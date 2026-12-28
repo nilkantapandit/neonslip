@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neonslip: push files over the edge of your screen</title>
+<meta name="description" content="Push a photo or file over the edge of your screen and it slips onto the phone or PC next to it. Free, with no account and no cloud.">
+<meta property="og:title" content="Neonslip">
+<meta property="og:description" content="Push a photo over the edge of your screen. It comes out on the next one.">
+<meta property="og:image" content="https://nilkantapandit.github.io/neonslip/img/pc.jpg">
+<meta name="theme-color" content="#0a1330">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#top"><img src="img/icon.png" alt="" width="36" height="36">Neonslip</a>
+  <nav><a href="#install">How to install</a><a href="#safe">Is it safe?</a></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="say">
+    <h1>Push it over the edge. It lands on the next screen.</h1>
+    <p>Neonslip moves photos and files between your phones and PCs. Drag one to the edge, let go, done. It's free, with no account and no cloud.</p>
+    <div class="get">
+      <a class="btn" href="Neonslip.apk" download>Download for Android</a>
+      <span>Version 2.0, 0.25 MB. Android 10 or newer.</span>
+    </div>
+    <p class="win"><b>On Windows?</b> <span id="win">Neonslip is being reviewed by the Microsoft Store and will be linked here.</span></p>
+  </div>
+
+  <div class="play" aria-label="A small demo of Neonslip">
+    <div class="pc" aria-hidden="true"><i>Your PC</i></div>
+    <div class="phone" aria-hidden="true"><i>Your phone</i></div>
+    <div class="photo" id="photo" aria-hidden="true"><img src="img/cat.jpg" alt="" draggable="false"></div>
+    <div class="photo ghost" id="ghost" aria-hidden="true"><img src="img/cat.jpg" alt="" draggable="false"></div>
+    <p class="tip"><span id="tip" aria-live="polite">Try it: drag the cat to the phone.</span> <button id="push" type="button">Push it for me</button></p>
+  </div>
+</section>
+
+<section class="shots">
+  <figure><img src="img/home.jpg" alt="Neonslip on a phone, with recent photos in a tray at the bottom" width="640" height="1387" loading="lazy"><figcaption><b>Push a photo up.</b> It comes out on the device you linked.</figcaption></figure>
+  <figure><img src="img/grid.jpg" alt="The photo tray pulled up into a full grid" width="640" height="1387" loading="lazy"><figcaption><b>Pull the tray up.</b> All your latest photos and videos are there.</figcaption></figure>
+  <figure><img src="img/received.jpg" alt="A received photo with buttons to open, share or delete it" width="640" height="1387" loading="lazy"><figcaption><b>Get it on the other side.</b> Open it, share it or find it in its folder.</figcaption></figure>
+</section>
+
+<section class="more">
+  <h2>More than sending files</h2>
+  <dl>
+    <div><dt>Your phone is a trackpad</dt><dd>Move the pointer, scroll and zoom on a linked PC. The PC asks you first.</dd></div>
+    <div><dt>Names you choose</dt><dd>Call a device “Accounts desk” or “Riya's phone”, so files go to the right one.</dd></div>
+    <div><dt>No router needed between phones</dt><dd>Two phones can connect directly over Wi-Fi Direct. This is new, so tell me if it doesn't work on yours.</dd></div>
+    <div><dt>Two PCs, one mouse</dt><dd>Push the pointer over the edge and use the PC next to it.</dd></div>
+  </dl>
+</section>
+
+<section class="install" id="install">
+  <h2>Install it on your phone</h2>
+  <p class="lead">Neonslip isn't on Google Play, so Android checks with you a few times. It does that for every app from outside Play. Here is what you'll see and what to tap. The words differ a little from phone to phone.</p>
+
+  <ol>
+    <li>
+      <div><h3>Download the file</h3><p>Tap <a href="Neonslip.apk" download>Download for Android</a> on your phone. Chrome says this kind of file might be harmful. It says so for every app file, before anything has been checked.</p></div>
+      <div class="ask"><b>File might be harmful</b><p>Do you want to download Neonslip.apk anyway?</p><div><span>Cancel</span><span class="tap">Download anyway</span></div></div>
+    </li>
+    <li>
+      <div><h3>Let your browser install it</h3><p>Open the downloaded file. Android asks for this once. Tap <b>Settings</b>, turn on <b>Allow from this source</b>, then go back.</p></div>
+      <div class="ask"><b>Install unknown apps</b><p class="row">Allow from this source <i class="switch"></i></p></div>
+    </li>
+    <li>
+      <div><h3>Let Google scan it</h3><p>Play Protect may not know the app yet and offer a scan. Choose <b>Scan app</b>. It takes a few seconds and it's the safest way.</p></div>
+      <div class="ask"><b>App scan recommended</b><p>Play Protect hasn't seen this app before.</p><div><span>Don't install</span><span class="tap">Scan app</span></div></div>
+    </li>
+    <li>
+      <div><h3>Install and open</h3><p>If the scan finds nothing, tap <b>Install</b>, then <b>Open</b>. After that you can turn <b>Allow from this source</b> off again.</p></div>
+      <div class="ask"><b>Neonslip</b><p>Do you want to install this app?</p><div><span>Cancel</span><span class="tap">Install</span></div></div>
+    </li>
+  </ol>
+
+  <div class="notes">
+    <div class="stop"><h3>When to stop</h3><p>If the scan says the app is <b>harmful</b>, don't install it. Delete the file and <a href="mailto:nilkantapandit@gmail.com">tell me</a>. Only use the file from this page, never one that somebody forwarded to you.</p></div>
+    <div><h3>On a Samsung phone</h3><p>If it says <b>Unknown app blocked</b>, Auto Blocker is on. Go to Settings, Security and privacy, Auto Blocker, and turn it off while you install. Turn it back on afterwards. You'll need to do the same for updates.</p></div>
+  </div>
+</section>
+
+<section class="safe" id="safe">
+  <h2>Is it safe?</h2>
+  <div class="cols">
+    <div>
+      <p>Your files go straight from one of your devices to the other, encrypted on the way. They never pass through a server, because there isn't one. There are no ads and no tracking.</p>
+      <p>The first time two devices link, both show the same six-digit code. You confirm it on both, so nobody can get in between.</p>
+      <p>Neonslip is made by one person, Nilkanta Pandit. The code isn't public, so it's fair to want proof: let Play Protect scan it, or check the file against the fingerprint here.</p>
+    </div>
+    <table>
+      <caption>What the app asks for, and why</caption>
+      <tr><th scope="row">Photos and videos</th><td>To show your latest ones in the tray. You can say no and pick files yourself.</td></tr>
+      <tr><th scope="row">Nearby devices</th><td>To find phones around you without a shared Wi-Fi. On Android 12 and older this counts as location. Your location is never read.</td></tr>
+      <tr><th scope="row">Notifications</th><td>To tell you when a file has arrived.</td></tr>
+    </table>
+  </div>
+  <details><summary>Check the file's fingerprint (SHA-256)</summary><code>6511334ae971f83e4c3f832123717b01c9752a3a1115e6c29a3598095390111b</code></details>
+</section>
+</main>
+
+<footer><p>Made in Kolkata by Nilkanta Pandit. Questions or a problem? <a href="mailto:nilkantapandit@gmail.com">nilkantapandit@gmail.com</a></p><p><a href="privacy.html">Privacy policy</a></p></footer>
+<script src="demo.js"></script>
+</body>
+</html>
