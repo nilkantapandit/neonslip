@@ -8,6 +8,6 @@ Push a photo or file over the edge of your screen and it slips onto the phone or
 
 For Windows: [Neonslip in the Microsoft Store](https://apps.microsoft.com/detail/9N43Q63LRZT1). It opens once Microsoft has finished its review.
 
-For Ubuntu: [neonslip.deb](neonslip.deb), then `sudo apt install ~/Downloads/neonslip.deb`.
+For Ubuntu: [neonslip.deb](neonslip.deb), then `sudo apt install ~/Downloads/neonslip.deb`. It's the Windows app running through Wine, not a true Ubuntu app. Wine gets installed too if it's missing.
 
 This repository holds the download page and the finished app, not the source code. Neonslip is free to use. Questions: nilkantapandit@gmail.com
