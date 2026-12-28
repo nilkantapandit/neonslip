@@ -28,6 +28,11 @@
   </div>
   <p class="small">Android 10 or newer, 0.25 MB. On Linux? <a href="#ubuntu">Get it for Ubuntu</a>.</p>
 
+  <div class="scan">
+    <img src="img/qr.svg" alt="QR code that opens the Android download on your phone" width="132" height="132">
+    <p><b>Get it on your phone</b>Point your phone's camera at the code. The Android app starts downloading there.</p>
+  </div>
+
   <div class="play" aria-label="A small demo of Neonslip">
     <div class="pc" aria-hidden="true"><canvas></canvas></div>
     <div class="phone" aria-hidden="true"><canvas></canvas></div>
@@ -127,8 +132,17 @@
 </section>
 </main>
 
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <img src="img/icon.png" alt="" width="64" height="64">
+  <h2 id="sheet-title" tabindex="-1" autofocus>Get Neonslip on this phone?</h2>
+  <p id="sheet-text">It's free, and only 0.25 MB. Android will ask you to confirm a few times, and the steps are on this page.</p>
+  <a class="btn" id="sheet-get" href="Neonslip.apk" download>Download for Android</a>
+  <button class="btn grey" id="sheet-close" type="button">Not now</button>
+</dialog>
+
 <footer><p>Made in Kolkata by Nilkanta Pandit. Questions or a problem? <a href="mailto:nilkantapandit@gmail.com">nilkantapandit@gmail.com</a></p><p><a href="privacy.html">Privacy policy</a></p></footer>
 <script src="water.js"></script>
 <script src="demo.js"></script>
+<script src="get.js"></script>
 </body>
 </html>
