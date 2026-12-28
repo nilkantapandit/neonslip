@@ -66,6 +66,9 @@ li>div:nth-child(1)>p{color:var(--label-2);margin:0}li p b{color:var(--label);fo
 .notes>div{padding:24px;border-radius:22px;background:var(--cell)}.notes p{margin:0;color:var(--label-2)}.notes b{color:var(--label);font-weight:600}
 .notes .stop h3{color:#ff6961}
 
+.ubuntu .btn{margin:26px 0 14px}.cmd{display:block;margin-top:12px;padding:14px 16px;border-radius:12px;background:#000;color:var(--label);font:15px/1.5 ui-monospace,Consolas,monospace;user-select:all}
+details p{margin:14px 0 2px;font-weight:600}
+
 .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px;margin-top:32px;align-items:start}.cols p{color:#c7c7cc}
 table{border-collapse:collapse;width:100%}caption{text-align:left;font-weight:600;font-size:18px;padding:16px 0 14px}
 th,td{text-align:left;vertical-align:top;padding:15px 0;border-top:.5px solid var(--line);font-size:16px}th{font-weight:600;padding-right:20px;width:36%}td{color:var(--label-2)}

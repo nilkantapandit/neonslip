@@ -26,7 +26,7 @@
     <a class="btn" href="Neonslip.apk" download>Download for Android</a>
     <a class="btn grey" id="store" href="https://apps.microsoft.com/detail/9N43Q63LRZT1">Get it from Microsoft Store</a>
   </div>
-  <p class="small">Android 10 or newer, 0.25 MB. <span id="win">The Windows app opens in the Store as soon as Microsoft finishes its review.</span></p>
+  <p class="small">Android 10 or newer, 0.25 MB. On Linux? <a href="#ubuntu">Get it for Ubuntu</a>. <span id="win">The Windows app opens in the Store as soon as Microsoft finishes its review.</span></p>
 
   <div class="play" aria-label="A small demo of Neonslip">
     <div class="pc" aria-hidden="true"><canvas></canvas></div>
@@ -87,6 +87,22 @@
   </div>
 </section>
 
+<section class="split ubuntu" id="ubuntu">
+  <div>
+    <h2>Install it on Ubuntu</h2>
+    <p class="lead">One file, and one line in the terminal.</p>
+    <a class="btn grey" href="neonslip.deb" download>Download for Ubuntu</a>
+    <p class="small">Version 2.0, 0.9 MB. Made for Ubuntu 26.04, 64-bit.</p>
+  </div>
+  <div class="group">
+    <dl>
+      <div><dt>Install it</dt><dd>Once it's in your Downloads folder, open Terminal and paste this. It asks for your password.<code class="cmd">sudo apt install ~/Downloads/neonslip.deb</code></dd></div>
+      <div><dt>Open Neonslip</dt><dd>Log out and back in once, then find it among your apps. The first start takes a little longer.</dd></div>
+      <div><dt>Good to know</dt><dd>It's the Windows app, running through Wine. Ubuntu downloads Wine for you if it's missing, and that is a much bigger download. On older versions of Ubuntu, sharing the mouse won't work, and I haven't tried the rest there.</dd></div>
+    </dl>
+  </div>
+</section>
+
 <section class="safe" id="safe">
   <h2>Is it safe?</h2>
   <div class="cols">
@@ -102,7 +118,7 @@
       <tr><th scope="row">Notifications</th><td>To tell you when a file has arrived.</td></tr>
     </table></div>
   </div>
-  <details><summary>Check the file's fingerprint (SHA-256)</summary><code>6511334ae971f83e4c3f832123717b01c9752a3a1115e6c29a3598095390111b</code></details>
+  <details><summary>Check a file's fingerprint (SHA-256)</summary><p>Neonslip.apk</p><code>6511334ae971f83e4c3f832123717b01c9752a3a1115e6c29a3598095390111b</code><p>neonslip.deb</p><code>a1c68da9411ddcaef182f7c56a45e617e01a32a4a0da64d763908adfec8ccc9e</code></details>
 </section>
 </main>
 
