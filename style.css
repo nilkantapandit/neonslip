@@ -39,6 +39,9 @@ section{padding-block:clamp(44px,6vw,76px)}
 .tip{color:var(--label-2);font-size:16px;margin-top:22px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:0 14px;max-width:none}
 .tip button{font:inherit;font-weight:600;color:var(--link);background:none;border:0;padding:10px 4px;cursor:pointer}.tip button:hover{text-decoration:underline;text-underline-offset:3px}
 
+.pc canvas,.phone canvas{display:block;width:100%;height:100%;border-radius:inherit}
+.rays,.waves{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}.rays{z-index:-1}.waves{z-index:9}
+
 .row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;margin-top:44px}
 figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:36px;box-shadow:0 0 0 1.5px #4a4a4d}
 figcaption{color:var(--label-2);margin-top:22px}figcaption b{display:block;color:var(--label);font-weight:600;font-size:19px;letter-spacing:-.01em}

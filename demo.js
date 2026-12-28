@@ -15,6 +15,23 @@
     if (d < 2) return path.setAttribute('d', '');
     path.setAttribute('d', `M${edge} ${top - k}Q${edge} ${top} ${at(k)} ${top}L${at(d - r)} ${top}Q${at(d)} ${top} ${at(d)} ${top + r}L${at(d)} ${bot - r}Q${at(d)} ${bot} ${at(d - r)} ${bot}L${at(k)} ${bot}Q${edge} ${bot} ${edge} ${bot + k}`);
   }
+  // Both screens show the water of the app. A click sends a wave through one; a photo that crosses sends one through each.
+  const seas = [], space = new Image();
+  space.onload = () => { for (const e of [pc, phone]) seas.push(Water.screen(e.firstElementChild, space)); };
+  space.src = 'img/space.jpg';
+  for (const [i, e] of [pc, phone].entries()) {
+    let at = null;
+    e.addEventListener('pointerdown', v => { at = [v.clientX, v.clientY]; });
+    e.addEventListener('pointerup', v => { if (!at || Math.hypot(v.clientX - at[0], v.clientY - at[1]) > 8) return; const b = e.getBoundingClientRect(); seas[i]?.ring(v.clientX - b.left, v.clientY - b.top, 9, 56, 460, .7); });
+  }
+  let beyond = false;
+  function cross(p, f) {
+    const now = x + photo.offsetWidth / 2 > p.r;
+    if (now === beyond) return;
+    beyond = now;
+    const m = y + photo.offsetHeight / 2;
+    seas[0]?.ring(p.w, m - p.t, 11, 80, 560, .7); seas[1]?.ring(0, m - f.t, 11, 80, 560, .7);
+  }
   function draw() {
     const p = box(pc), f = box(phone), w = photo.offsetWidth, over = Math.max(0, x + w - p.r), gap = f.l - p.r;
     photo.style.transform = `translate(${x}px,${y}px)`;
@@ -24,6 +41,7 @@
     const into = Math.max(0, p.r - x);
     ghost.style.clipPath = into ? `inset(-60px -60px -60px ${Math.min(w, into)}px)` : 'none';
     ghost.style.visibility = over ? 'visible' : 'hidden';
+    cross(p, f);
     const h = photo.offsetHeight, m = 9, on = over > 0 && over < w;
     swell(glass[0], p.r, on ? x - m : p.r, 1, y - m, y + h + m);
     swell(glass[1], f.l, on ? x + gap + w + m : f.l, -1, y - m, y + h + m);
