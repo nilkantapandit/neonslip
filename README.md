@@ -6,6 +6,6 @@ Push a photo or file over the edge of your screen and it slips onto the phone or
 
 **[Download for Android and see how to install it](https://nilkantapandit.github.io/neonslip/)**
 
-Neonslip for Windows is being reviewed by the Microsoft Store.
+For Windows: [Neonslip in the Microsoft Store](https://apps.microsoft.com/detail/9N43Q63LRZT1). It opens once Microsoft has finished its review.
 
 This repository holds the download page and the finished app, not the source code. Neonslip is free to use. Questions: nilkantapandit@gmail.com
